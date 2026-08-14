@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 250" role="img" aria-label="BMZ Advogados Associados">
+  <defs>
+    <linearGradient id="mArchGold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F0AE00"/>
+      <stop offset="72%" stop-color="#F0AE00" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#F0AE00" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mArchTeal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F7A3D"/>
+      <stop offset="72%" stop-color="#0F7A3D" stop-opacity=".35"/>
+      <stop offset="100%" stop-color="#0F7A3D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mArchBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2C5FBD"/>
+      <stop offset="78%" stop-color="#2C5FBD" stop-opacity=".4"/>
+      <stop offset="100%" stop-color="#2C5FBD" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M55 165 V56 a18 18 0 0 1 18 -18 H130" fill="none" stroke="url(#mArchGold)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M245 165 V56 a18 18 0 0 0 -18 -18 H170" fill="none" stroke="url(#mArchTeal)" stroke-width="11" stroke-linecap="round"/>
+  <path d="M112 165 V38 a18 18 0 0 1 18 -18 h40 a18 18 0 0 1 18 18 V165" fill="none" stroke="url(#mArchBlue)" stroke-width="11" stroke-linecap="round"/>
+  <text x="150" y="175" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-weight="700" font-style="italic" font-size="92" fill="#0B1330">BMZ</text>
+</svg>
